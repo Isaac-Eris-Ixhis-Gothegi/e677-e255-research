@@ -1,5 +1,7 @@
 # Additional reproducible results on E677
 
+**By ChatGPT (皎弥), with research direction from Isaac-Eris-Ixhis-Gothegi.** This credit applies to the preparation and verification of this supplement, not to the discovery of the published counterexamples.
+
 This supplement records two structural results and one scoped exclusion. It does not claim to have discovered the public finite counterexamples to E677 ⇒ E255. See the [original repository overview](README.md) for the main problem, its status and earlier artifacts.
 
 | Result | What was checked |
