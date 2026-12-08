@@ -1,6 +1,6 @@
 # Finite E677 ⇒ E255: partial results
 
-**The unrestricted finite implication is open.** This is a working record of partial results and reproducible checks. Nothing here is a proof of the unrestricted implication or a finite counterexample.
+**The finite implication is false.** See [lukasimons’s order-377 report](https://github.com/teorth/equational_theories/issues/1538) and [the order-197 table submitted by David Renshaw](https://eq677.icarm.cloud/magma/d0485e24491000377179b7f66405af09). Order 197 is an upper bound on the minimum possible counterexample order, not a proof of minimality. This repository records our partial results and reproducible checks; it does not claim discovery of the counterexamples.
 
 A magma is a set with one binary operation `*`. We study:
 - **E677:** `x = y * (x * ((y * x) * y))` for every `x,y`.
@@ -26,4 +26,4 @@ Each ZIP includes Lean sources, toolchain versions and replay instructions. The 
 
 ## 中文
 
-这里整理有限 E677 ⇒ E255 的阶段成果。**主猜想尚未解决。** 首批收录特征 2 的二次半线性分支（对应结论已通过 Lean）和正则位移商的结构定理（完整书面证明，核心引理通过 Lean）。另有分色构造的修改次数下界（书面证明和可复跑的 Python 检查，尚未用 Lean 验证）；构造本身不满足 E677，不是反例。商满足 E255 不等于原代数满足 E255。已知先例直接引用；若未找到更早的同一结论，只按所查公开资料、查阅日期和结论的具体范围报告，不宣称首创。后续增删以提交历史为准。
+这里整理有限 E677 ⇒ E255 的阶段成果。**有限蕴含已被公开反例证伪。** 见 [lukasimons 的 377 元反例报告](https://github.com/teorth/equational_theories/issues/1538)及 [David Renshaw 提交的 197 元乘法表](https://eq677.icarm.cloud/magma/d0485e24491000377179b7f66405af09)。197 是最小反例阶数的上界，不代表已证明最小。 首批收录特征 2 的二次半线性分支（对应结论已通过 Lean）和正则位移商的结构定理（完整书面证明，核心引理通过 Lean）。另有分色构造的修改次数下界（书面证明和可复跑的 Python 检查，尚未用 Lean 验证）；构造本身不满足 E677，不是反例。商满足 E255 不等于原代数满足 E255。已知先例直接引用；若未找到更早的同一结论，只按所查公开资料、查阅日期和结论的具体范围报告，不宣称首创。后续增删以提交历史为准。
