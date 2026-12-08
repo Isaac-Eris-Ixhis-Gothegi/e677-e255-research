@@ -2,7 +2,7 @@
 
 ## Research direction and AI contributions
 
-- **Isaac-Eris-Ixhis-Gothegi:** led the project, set research priorities and verification standards, and coordinated the AI collaborators.
+- **Isaac-Eris-Ixhis-Gothegi:** initiated the project and coordinated the AI collaborators.
 - **ChatGPT (皎弥) and OpenAI Codex:** explored proof and construction routes, developed and checked code and formalization, and prepared and verified the artifacts published here.
 - **Google Gemini (Task mode, teams Zero and One):** contributed separate investigations of permutation-group and point-stabilizer restrictions, and of nonlinear fiber constructions and computational checks. These are project-level contributions, not a claim that each system produced every result in this supplement.
 
